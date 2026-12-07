@@ -186,6 +186,7 @@ public class SortVisualizer extends JFrame {
 
         JPanel row1 = new JPanel(new FlowLayout(FlowLayout.LEFT, 8, 2));
         row1.add(new JLabel("Algorithm:"));
+        algoBox.setMaximumRowCount(20);
         row1.add(algoBox);
         row1.add(Box.createHorizontalStrut(20));
         row1.add(new JLabel("Data type:"));
